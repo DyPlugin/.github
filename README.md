@@ -11,4 +11,4 @@ The public profile for **[DyPlugin](https://github.com/DyPlugin)**, home of Dyna
 
 GitHub displays `profile/README.md` on the organization's public overview. The Turkish version is linked from that profile. Shared visual assets are stored in `assets/`.
 
-Plugin documentation, downloads, issue reports and licenses live in the individual project repositories: [DyClaim](https://github.com/DyPlugin/DyClaim), [DyRTP](https://github.com/DyPlugin/DyRTP), [DyDiscord](https://github.com/DyPlugin/DyDiscord) and [DyHomes](https://github.com/DyPlugin/DyHomes).
+Plugin documentation, downloads, issue reports and licenses live in the individual project repositories: [DyClaim](https://github.com/DyPlugin/DyClaim), [DyMarket](https://github.com/DyPlugin/DyMarket), [DyHomes](https://github.com/DyPlugin/DyHomes), [DyRTP](https://github.com/DyPlugin/DyRTP) and [DyDiscord](https://github.com/DyPlugin/DyDiscord).

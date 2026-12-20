@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Dynasty Plugins">
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+  <g font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="48" y="96" fill="#1f2328" font-size="58" font-weight="600">Dynasty Plugins</text>
+    <text x="50" y="140" fill="#1f2328" font-size="21">Land, economy, teleports and Discord for Minecraft servers.</text>
+    <text x="50" y="170" fill="#59636e" font-size="16">by Claw / cl5w · Türkiye</text>
+  </g>
+</svg>
