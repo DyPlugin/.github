@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://github.com/DyPlugin/.github/blob/main/profile/README.tr.md">Türkçe</a>
+  <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="https://discord.gg/wNCAaDpzve">Discord</a> · <a href="https://github.com/DyPlugin/.github/blob/main/profile/README.tr.md">Türkçe</a>
 </p>
 
 Dynasty Plugins is a small set of Minecraft server plugins made by [Claw](https://github.com/cl5w) in Türkiye. Each one does one job, keeps its config readable and works on its own, and they get more useful when installed together.
@@ -40,7 +40,7 @@ None of these links are required. Install one plugin, and add the rest when you 
 
 ## Help and bug reports
 
-Questions go to [DyHub on Discord](https://discord.gg/dyhub). For bugs and feature requests, open an issue in the plugin's repository with the plugin version, server software, Minecraft and Java versions, the steps to reproduce and the relevant log. Remove tokens and passwords from config files before posting them.
+Questions go to [DyHub on Discord](https://discord.gg/wNCAaDpzve). For bugs and feature requests, open an issue in the plugin's repository with the plugin version, server software, Minecraft and Java versions, the steps to reproduce and the relevant log. Remove tokens and passwords from config files before posting them.
 
 Pull requests for fixes, translations and docs are welcome. For anything bigger, open an issue first so we can talk about it.
 
