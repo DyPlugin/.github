@@ -6,7 +6,7 @@ The public profile for **[DyPlugin](https://github.com/DyPlugin)**, home of Dyna
 - [Organizasyon profili — Türkçe](profile/README.tr.md)
 - [Website](https://dynastyplugins.com)
 - [Downloads on Modrinth](https://modrinth.com/organization/dyplugin)
-- [Discord community](https://discord.gg/dyhub)
+- [Discord community](https://discord.gg/wNCAaDpzve)
 - [Founder: Claw / cl5w](https://github.com/cl5w)
 
 GitHub displays `profile/README.md` on the organization's public overview. The Turkish version is linked from that profile. Shared visual assets are stored in `assets/`.
