@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://github.com/DyPlugin/.github/blob/main/profile/README.md">English</a>
+  <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="https://discord.gg/wNCAaDpzve">Discord</a> · <a href="https://github.com/DyPlugin/.github/blob/main/profile/README.md">English</a>
 </p>
 
 Dynasty Plugins, Türkiye'den [Claw](https://github.com/cl5w) tarafından geliştirilen küçük bir Minecraft sunucu eklentileri ailesi. Her eklenti tek bir işi yapar, ayarları okunaklıdır ve tek başına çalışır; birlikte kurulduklarında daha da kullanışlı hale gelirler.
@@ -40,7 +40,7 @@ Bu bağlantıların hiçbiri zorunlu değil. Tek bir eklentiyle başlayıp diğe
 
 ## Destek ve hata bildirimi
 
-Sorularınız için [DyHub Discord](https://discord.gg/dyhub) sunucusuna gelebilirsiniz. Hata ve özellik istekleri için eklentinin deposunda bir issue açın. Eklenti sürümünü, sunucu yazılımını, Minecraft ve Java sürümlerini, hatayı tekrarlama adımlarını ve ilgili log kaydını ekleyin. Ayar dosyalarını paylaşmadan önce içindeki token ve şifreleri silin.
+Sorularınız için [DyHub Discord](https://discord.gg/wNCAaDpzve) sunucusuna gelebilirsiniz. Hata ve özellik istekleri için eklentinin deposunda bir issue açın. Eklenti sürümünü, sunucu yazılımını, Minecraft ve Java sürümlerini, hatayı tekrarlama adımlarını ve ilgili log kaydını ekleyin. Ayar dosyalarını paylaşmadan önce içindeki token ve şifreleri silin.
 
 Düzeltme, çeviri ve belge için pull request gönderebilirsiniz. Daha büyük değişiklikler için önce bir issue açın, birlikte konuşalım.
 
